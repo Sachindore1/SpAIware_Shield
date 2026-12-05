@@ -1,0 +1,6 @@
+{
+  "name": "SpAIware Shield",
+  "description": "Multi-layer SIEM and cross-session persistent memory attack detection framework for LLM agents with forensic provenance, MITRE ATT&CK mapping, Rust/Python sensor SDKs, and automated PDF incident reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
